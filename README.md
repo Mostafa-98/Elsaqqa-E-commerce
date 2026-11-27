@@ -1,8 +1,27 @@
-# React + Vite
+# ElsaQa E-commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An e-commerce front-end practice project with login and sign-up screens.
 
-Currently, two official plugins are available:
+**Live demo:** https://mostafa-98.github.io/Elsaqqa-E-commerce/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Built with
+
+React, Vite, Tailwind CSS, JavaScript
+
+## Features
+
+- Login and sign-up screens
+- Responsive layout styled with Tailwind CSS
+
+## Run locally
+
+```bash
+git clone https://github.com/Mostafa-98/Elsaqqa-E-commerce.git
+cd Elsaqqa-E-commerce
+npm install
+npm run dev
+```
+
+## Author
+
+Mostafa ElsaQa, Junior Front-End Developer. [GitHub](https://github.com/Mostafa-98) | [LinkedIn](https://www.linkedin.com/in/moustafa-elsaqqa/)
