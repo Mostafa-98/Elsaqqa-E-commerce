@@ -22,7 +22,7 @@ const ResetPassword = () => {
                 .required("New password is required")
                 .matches(
                     /^[A-Z][a-z0-9]{6,}$/,
-                    "Password must start with a capital letter and contain at least 4 characters"
+                    "Password must start with a capital letter and be followed by at least 6 lowercase letters or numbers"
                 ),
         }),
         onSubmit: async (values) => {

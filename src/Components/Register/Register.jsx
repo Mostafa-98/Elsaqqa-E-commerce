@@ -26,7 +26,7 @@ const Register = () => {
     {
       name: Yup.string().required('Name is required').min(3, 'Name must be at least 3 characters').max(15, 'Name must be at most 50 characters'),
       email: Yup.string().email('Invalid email').required('Email is required'),
-      password: Yup.string().required('Password is required').matches(/^[A-Z][a-z0-9]{6,}$/, 'Password must start with a capital letter and contain at least 4 characters'),
+      password: Yup.string().required('Password is required').matches(/^[A-Z][a-z0-9]{6,}$/, 'Password must start with a capital letter and be followed by at least 6 lowercase letters or numbers'),
       rePassword: Yup.string().required('Re-Password is required').oneOf([Yup.ref('password')], 'Passwords must match'),
       phone: Yup.string().required('Phone is required').matches(/^01[0125][0-9]{8}$/, "Enter an Egyptian phone number")
 

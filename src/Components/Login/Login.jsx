@@ -28,7 +28,7 @@ const Login = () => {
   const validYup = Yup.object().shape(
     {
       email: Yup.string().email('Invalid email').required('Email is required'),
-      password: Yup.string().required('Password is required').matches(/^[A-Z][a-z0-9]{6,}$/, 'Password must start with a capital letter and contain at least 4 characters'),
+      password: Yup.string().required('Password is required').matches(/^[A-Z][a-z0-9]{6,}$/, 'Password must start with a capital letter and be followed by at least 6 lowercase letters or numbers'),
 
     }
   )
